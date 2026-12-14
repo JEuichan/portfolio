@@ -7,8 +7,10 @@
 
 | 프로젝트 | 기간 | 역할 | 링크 |
 |---|---|---|---|
-| [animalbar](#1-animalbar) | 2026.08 ~ 진행 중 | 3인 팀 기획·PM (개발·아트 병행) | [Steam](https://store.steampowered.com/app/5494790/AnimalBar/) · [animal-bar.com](https://animal-bar.com/) · [배포 저장소](https://github.com/daeungchan/animalbar-releases) |
+| [animalbar](#1-animalbar) | 2026.08 ~ 진행 중 | 3인 팀 기획·PM (개발·아트 병행) | [Steam](https://store.steampowered.com/app/5494790/AnimalBar/) · [animal-bar.com](https://animal-bar.com/) · [배포 저장소](https://github.com/daeungchan/animalbar-releases) · [작업 기록](docs/animalbar.md) |
 | [파운드리머 인턴십 로봇 조작 화면](#2-파운드리머-인턴십--자율-픽-앤-플레이스-로봇-조작-화면) | 2026.10 ~ 11 | 사용자용 웹 UI 담당 | [코드](https://github.com/todtras/desk-cleanup-robot/tree/ui/screen/dev/app/static) · [작업 정리](docs/foundreamer-intern-web-ui.md) |
+| [PokeDesk](#3-pokedesk) | 2026.09 ~ 개발 중 | macOS 지원 담당 (중간 합류) | [저장소](https://github.com/anjihong/PokeDesk) · [작업 기록](docs/pokedesk.md) |
+| [Manta](#4-manta) | 2026.12 ~ 개발 중 | 1인 개발 (설계·결정, 구현은 AI 도구) | 비공개 · [작업 기록](docs/manta.md) |
 
 ---
 
@@ -47,6 +49,7 @@
 
 ### 링크
 
+- 누가 무엇을 왜 했는지(시간순, 팀원 작업 구분): [docs/animalbar.md](docs/animalbar.md)
 - 웹 데모: https://animal-bar.com/ (브라우저에서 키를 누르면 재화가 떨어지고 동물이 주워 갑니다)
 - Steam 스토어 페이지: https://store.steampowered.com/app/5494790/AnimalBar/
 - 다운로드·릴리스 노트: https://github.com/daeungchan/animalbar-releases/releases
@@ -80,6 +83,23 @@
 - 코드: https://github.com/todtras/desk-cleanup-robot/tree/ui/screen/dev/app/static
 - 작업 정리 문서(시간순 작업, 기능, API 계약, 디자인 기준, 검증, 도구): [docs/foundreamer-intern-web-ui.md](docs/foundreamer-intern-web-ui.md)
 - 설계 설명·서버 요청 목록: [README_UI.md](https://github.com/todtras/desk-cleanup-robot/blob/ui/screen/dev/app/static/README_UI.md) · 사용 시나리오 점검 기록: [UX_REVIEW.md](https://github.com/todtras/desk-cleanup-robot/blob/ui/screen/dev/app/static/UX_REVIEW.md)
+
+---
+
+## 3. PokeDesk
+
+투명 오버레이 창에서 포켓몬을 키우는 팬게임 데스크톱 펫. 다른 사람이 만들던 Windows 전용 WPF 프로젝트에 2026.09.22 중간 합류해 **macOS 지원**을 맡았습니다. 현황과 선택지(Avalonia 전환 / 로직 분리)를 이슈로 정리한 뒤 Avalonia 11 · .NET 10으로 전환했고, main에 들어오는 기능(알 등급, 이로치, 진화 연출)을 하나씩 이식하고 있습니다.
+
+- 저장소: https://github.com/anjihong/PokeDesk · 작업 브랜치: [window_dev](https://github.com/anjihong/PokeDesk/tree/window_dev)
+- 누가 무엇을 왜 했는지: [docs/pokedesk.md](docs/pokedesk.md)
+
+---
+
+## 4. Manta
+
+폰과 데스크톱을 AI 에이전트로 조작하는 오픈소스 TypeScript 모노레포. 폰 제어 에이전트 앱, Claude Code를 돌리는 Android 터미널 앱, 세션 간 협업을 하는 데스크톱 앱으로 이루어져 있습니다. 1인 프로젝트로, 설계 문서의 [결정]은 제가, [제안]과 구현은 Claude Code·Codex가 맡는 방식으로 2026.12.03부터 만들고 있습니다. 저장소는 아직 비공개입니다.
+
+- 무엇을 왜 만들었는지(시간순, 결정 근거): [docs/manta.md](docs/manta.md)
 
 ---
 
